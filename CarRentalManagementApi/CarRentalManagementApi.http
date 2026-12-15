@@ -1,0 +1,6 @@
+@CarRentalManagementApi_HostAddress = http://localhost:5183
+
+GET {{CarRentalManagementApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
